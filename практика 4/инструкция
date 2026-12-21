@@ -1,0 +1,9 @@
+Это остановит задачи, но сохранит стек, сеть, тома. При показе:
+
+bash
+sudo docker service scale app_web-server=1 app_db=3
+(или app_db=1, если хотите как в начале). Затем:
+
+bash
+sudo docker stack services app
+Проверить, что 1/1 и 3/3, и открыть сайт.
