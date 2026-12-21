@@ -1,0 +1,27 @@
+version: '3.7'
+services:
+  web-server:
+    build:
+      context: .
+      dockerfile: php.Dockerfile
+    image: katerryb/crudback:latest
+    restart: always
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+  db:
+    build:
+      context: .
+      dockerfile: mysql.Dockerfile
+    image: katerryb/mysql:latest
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: lampdb
+    volumes:
+      - mysql-data:/var/lib/mysql
+
+volumes:
+  mysql-data:
