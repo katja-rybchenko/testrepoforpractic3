@@ -1,0 +1,3 @@
+git clone --depth 1 --filter=blob:none --sparse https://github.com/katja-rybchenko/testrepoforpractic3.git
+cd testrepoforpractic3
+git sparse-checkout set практика 4
