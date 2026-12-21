@@ -1,0 +1,1 @@
+sudo docker swarm join --token SWMTKN-1-4ryfvbwek5rr8r8bdqi86or5xronse923jl227c7kh9d1tj2x8-9hyegjq26opf3cw8p5sqb25rl 192.168.0.1:2377
